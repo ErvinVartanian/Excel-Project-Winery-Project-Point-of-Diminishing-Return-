@@ -38,6 +38,8 @@ For 2024, the profit-maximizing plan is to sell about 27,000 bottles at around $
 Tools
 Excel: regression (Data Analysis ToolPak), formula modeling, data tables, charts
 
+<img width="927" height="999" alt="image" src="https://github.com/user-attachments/assets/b9d6c043-b15e-4278-91a2-e4a35b693cbb" />
+<img width="1077" height="941" alt="image" src="https://github.com/user-attachments/assets/8a5d3433-a151-42b7-8674-53060e2ec7f3" />
 
-<img width="908" height="994" alt="image" src="https://github.com/user-attachments/assets/071f9b33-cd0a-47f8-a2f5-c8a09367b17a" />
+
 
