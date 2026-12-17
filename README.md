@@ -1,7 +1,5 @@
 Winery Profit Maximization: Demand Estimation & Optimal Pricing (Excel)
 
-Key result: For 2024, the profit-maximizing plan is to sell about 27,000 bottles at around $38.94 each, for an estimated profit of about $574,000.
-
 Business question
 
 How many bottles should a small winery (about 2,000 cases, or 24,000 bottles, a year) produce, and what price should it charge, to maximize profit next year?
@@ -31,15 +29,15 @@ Optimal price	~$38.94 per bottle
 Projected profit	~$574,000
 
 
-Takeaways
+
 Demand depends strongly on consumer income, so rising household income gives the winery room to raise prices.
 The best output level is slightly above the winery's current capacity, which supports a small expansion.
 The price coefficient isn't statistically significant (p ≈ 0.33), so the price recommendation should be checked against more data before acting on it.
-Tools
+For 2024, the profit-maximizing plan is to sell about 27,000 bottles at around $38.94 each, for an estimated profit of about $574,000
 
+Tools
 Excel: regression (Data Analysis ToolPak), formula modeling, data tables, charts
 
 
-<img width="908" height="997" alt="image" src="https://github.com/user-attachments/assets/362c79ed-3094-4ae1-ace6-8e7b278679e3" />
 <img width="908" height="994" alt="image" src="https://github.com/user-attachments/assets/071f9b33-cd0a-47f8-a2f5-c8a09367b17a" />
 
